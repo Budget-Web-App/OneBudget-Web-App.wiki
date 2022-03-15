@@ -1,6 +1,6 @@
 categories resource type
 
-### Methods
+Methods
 
 | Method         | return type         | description |
 |----------------|---------------------|-------------|
@@ -10,7 +10,7 @@ categories resource type
 | update category| category            |             |
 | delete category| None                |             |
 
-### Properties
+Properties
 | Property     | type      | description|
 |--------------|-----------|------------|
 | id           | string    |            |
@@ -21,3 +21,5 @@ categories resource type
 | note         | string    |            |
 | hidden       | bool      |            |
 | deleted      | bool      |            |
+
+# List
