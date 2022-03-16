@@ -23,3 +23,25 @@ Properties
 | deleted      | bool      |            |
 
 # List
+
+Namespace: []
+
+Permissions
+One of the following permissions is required to call this API. To learn more, including how to choose permissions, see [permissions](http://wwww.test.com)
+| permission type | Permissions (from least to most privileged) |
+|-----------------|---------------------------------------------|
+|                 |                                             |
+
+http request
+```http
+GET /categories
+```
+
+Request body
+Do not supply a request body for this method.
+
+Response
+
+Examples
+
+Example 1: Get all categories
